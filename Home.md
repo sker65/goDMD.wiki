@@ -1,5 +1,3 @@
 Willkommen zum goDMD wiki!
 
-Hier ist beschrieben:
-
-* Das Flashen der Firmware
+Siehe http://go-dmd.de/
